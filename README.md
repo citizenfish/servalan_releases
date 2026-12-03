@@ -15,14 +15,14 @@ Download the latest installer from **[Releases](../../releases/latest)**:
 
 The feedback builds are not signed yet, so macOS and Windows will warn you the first time you open Servalan. [Installing Servalan](docs/install.md) shows how to get past the warning.
 
-## The current release: 0.1.10
+## The current release: 0.1.11
 
-**New in 0.1.10:**
+**New in 0.1.11:**
 
-- **Select a stretch on any route,** including a file you haven't made your own version of, the sample, or a route you're only viewing. See its figures, zoom to it, copy it, or save it as a section.
-- **Download with Servalan's heights.** When a route from a file had missing heights, you can include the ones Servalan added. Your file's own heights are never changed.
-- **Main roads named in Roads only.** Things to check lists each main road the route uses, with its length.
-- **A read-only library opens every route view-only,** and says so plainly.
+- **Find a place reads as one panel,** with "Show all on the map" inside it and nothing on the map drawn over it.
+- **A stretch's ends named:** a stretch from the route's start or to its finish says so in words.
+- **The same heights everywhere:** a route shown alongside, or your own version viewed read-only, uses the heights Servalan filled in.
+- **Quicker selecting on long routes,** checked on Windows too.
 
 Each release's full notes are on the **[Releases](../../releases)** page.
 
